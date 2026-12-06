@@ -204,6 +204,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); letter-spacing: -.045em; line-heigh
 }
 .papers li + li { border-top: 1px solid var(--line); margin-top: .7rem; padding-top: .7rem; }
 .papers a { display: inline-block; line-height: 1.45; }
+.poster-details { margin-top: .4rem; color: var(--muted); font-size: .875rem; }
 .topics { display: flex; flex-wrap: wrap; gap: .4rem; }
 .topics li {
   border: 1px solid var(--line);
