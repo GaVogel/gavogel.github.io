@@ -21,7 +21,7 @@ Open `http://127.0.0.1:8000/compact.html` to review the compact networking page.
 1. Use a public repository named `gavogel.github.io` under the GitHub account `GaVogel`. This is the repository name GitHub Pages requires for the account’s root website. See [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart).
 2. Commit `index.html`, `compact.html`, `styles.css`, `compact.css`, `theme.js`, `assets/`, `.nojekyll`, `.gitignore`, and this README to `main`. Keep the original `Gabriel_Vogel_CV.pdf` local. Check that the only CV on the branch is `assets/Gabriel_Vogel_CV_Public.pdf`.
 3. In the repository’s **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save. See the [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-4. Open `https://gavogel.github.io/` for the full profile and `https://gavogel.github.io/compact.html` for the compact version. Check links and downloads there, and scan the QR code with a phone before printing or sharing it. Both QR files encode the root address `https://gavogel.github.io/`.
+4. Open `https://gavogel.github.io/` for the full profile and `https://gavogel.github.io/compact.html` for the compact version. Check links and downloads there, and scan the QR code with a phone before printing or sharing it. Both QR files encode the compact page at `https://gavogel.github.io/compact.html`.
 
 ## Edit the site
 
@@ -32,7 +32,7 @@ Open `http://127.0.0.1:8000/compact.html` to review the compact networking page.
 - **QR code.** Generate a static SVG and PNG from the exact published HTTPS URL with a four-module white border and dark modules. Save them as `assets/website-qr.svg` and `assets/website-qr.png`, then scan both. With a locally installed `qrencode`, for example:
 
   ```sh
-  site_url='https://gavogel.github.io/'
+  site_url='https://gavogel.github.io/compact.html'
   qrencode -l M -m 4 -t SVG -o assets/website-qr.svg "$site_url"
   qrencode -l M -m 4 -s 14 -t PNG -o assets/website-qr.png "$site_url"
   ```

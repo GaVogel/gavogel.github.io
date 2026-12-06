@@ -77,6 +77,19 @@
   font-size: .8rem;
 }
 
+.card-schedule {
+  margin-top: .9rem;
+  padding: .8rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--panel);
+}
+
+.card-schedule h2 { font: inherit; font-weight: 700; }
+.card-schedule ul { list-style: none; padding: 0; }
+.card-schedule li { margin-top: .55rem; font-size: .875rem; }
+.card-schedule li span { display: block; color: var(--muted); }
+
 .card-secondary {
   display: flex;
   flex-wrap: wrap;
