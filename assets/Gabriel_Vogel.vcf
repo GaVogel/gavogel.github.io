@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vogel;Gabriel;;;
+FN:Gabriel Vogel
+ORG:TU Delft
+TITLE:PhD Candidate
+EMAIL;TYPE=INTERNET,WORK:g.vogel@tudelft.nl
+URL:https://www.linkedin.com/in/gabriel-vogel-2512a9212/
+END:VCARD

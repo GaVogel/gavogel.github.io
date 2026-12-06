@@ -1,0 +1,93 @@
+.compact-page {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 100svh;
+  padding: clamp(.625rem, 3vw, 2rem);
+}
+
+.contact-card {
+  position: relative;
+  width: min(100%, 28rem);
+  padding: 1.15rem clamp(.8rem, 4vw, 1.4rem) .85rem;
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+}
+
+.contact-card .theme {
+  position: absolute;
+  top: .7rem;
+  right: .7rem;
+}
+
+.card-intro { text-align: center; }
+
+.card-photo {
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  margin-inline: auto;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 62% center;
+}
+
+.card-intro h1 {
+  margin-top: .65rem;
+  font: 700 1.55rem/1.2 "Segoe UI", Helvetica, Arial, sans-serif;
+  letter-spacing: -.025em;
+}
+
+.card-field { margin-top: .3rem; font-weight: 650; }
+.card-affiliations { margin-top: .2rem; color: var(--muted); font-size: .925rem; }
+.card-availability { margin-top: .38rem; color: var(--accent); font-size: .925rem; font-weight: 700; }
+
+.contact-card nav { display: block; margin-top: 1rem; }
+
+.card-links {
+  list-style: none;
+  display: grid;
+  gap: .55rem;
+  padding: 0;
+}
+
+.card-links .button {
+  display: flex;
+  gap: .65rem;
+  min-height: 3rem;
+  padding: .5rem .85rem;
+  border-radius: .65rem;
+  font-size: 1rem;
+}
+
+.card-links svg {
+  flex: 0 0 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card-links .file-type {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+.card-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 1.1rem;
+  margin-top: .4rem;
+  font-size: .9rem;
+}
+
+.card-secondary a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
